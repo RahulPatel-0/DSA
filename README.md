@@ -60,6 +60,7 @@
 | [0022-generate-parentheses](https://github.com/RahulPatel-0/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/RahulPatel-0/DSA/tree/master/0032-longest-valid-parentheses) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RahulPatel-0/DSA/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
+| [2243-check-if-all-as-appears-before-all-bs](https://github.com/RahulPatel-0/DSA/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [3019-furthest-point-from-origin](https://github.com/RahulPatel-0/DSA/tree/master/3019-furthest-point-from-origin) |
 | [3811-reverse-degree-of-a-string](https://github.com/RahulPatel-0/DSA/tree/master/3811-reverse-degree-of-a-string) |
 ## Counting
