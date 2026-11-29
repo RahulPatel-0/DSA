@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/RahulPatel-0/DSA/tree/master/0001-two-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RahulPatel-0/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RahulPatel-0/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1477-product-of-the-last-k-numbers](https://github.com/RahulPatel-0/DSA/tree/master/1477-product-of-the-last-k-numbers) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/RahulPatel-0/DSA/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/RahulPatel-0/DSA/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/RahulPatel-0/DSA/tree/master/2706-minimum-score-by-changing-two-elements) |
@@ -36,6 +37,7 @@
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RahulPatel-0/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RahulPatel-0/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1477-product-of-the-last-k-numbers](https://github.com/RahulPatel-0/DSA/tree/master/1477-product-of-the-last-k-numbers) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/RahulPatel-0/DSA/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/RahulPatel-0/DSA/tree/master/4084-maximize-sum-of-squares-of-digits) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/RahulPatel-0/DSA/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
@@ -120,4 +122,16 @@
 |  |
 | ------- |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/RahulPatel-0/DSA/tree/master/1486-find-the-distance-value-between-two-arrays) |
+## Design
+|  |
+| ------- |
+| [1477-product-of-the-last-k-numbers](https://github.com/RahulPatel-0/DSA/tree/master/1477-product-of-the-last-k-numbers) |
+## Data Stream
+|  |
+| ------- |
+| [1477-product-of-the-last-k-numbers](https://github.com/RahulPatel-0/DSA/tree/master/1477-product-of-the-last-k-numbers) |
+## Prefix Sum
+|  |
+| ------- |
+| [1477-product-of-the-last-k-numbers](https://github.com/RahulPatel-0/DSA/tree/master/1477-product-of-the-last-k-numbers) |
 <!---LeetCode Topics End-->
