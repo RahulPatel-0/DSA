@@ -38,6 +38,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RahulPatel-0/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RahulPatel-0/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/RahulPatel-0/DSA/tree/master/1477-product-of-the-last-k-numbers) |
+| [3625-stone-removal-game](https://github.com/RahulPatel-0/DSA/tree/master/3625-stone-removal-game) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/RahulPatel-0/DSA/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/RahulPatel-0/DSA/tree/master/4084-maximize-sum-of-squares-of-digits) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/RahulPatel-0/DSA/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
@@ -72,6 +73,7 @@
 ## Simulation
 |  |
 | ------- |
+| [3625-stone-removal-game](https://github.com/RahulPatel-0/DSA/tree/master/3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/RahulPatel-0/DSA/tree/master/3811-reverse-degree-of-a-string) |
 ## Stack
 |  |
