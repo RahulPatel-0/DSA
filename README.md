@@ -37,6 +37,7 @@
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RahulPatel-0/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RahulPatel-0/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1307-ugly-number-iii](https://github.com/RahulPatel-0/DSA/tree/master/1307-ugly-number-iii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/RahulPatel-0/DSA/tree/master/1477-product-of-the-last-k-numbers) |
 | [3625-stone-removal-game](https://github.com/RahulPatel-0/DSA/tree/master/3625-stone-removal-game) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/RahulPatel-0/DSA/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
@@ -118,6 +119,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [1307-ugly-number-iii](https://github.com/RahulPatel-0/DSA/tree/master/1307-ugly-number-iii) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/RahulPatel-0/DSA/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/RahulPatel-0/DSA/tree/master/2210-find-target-indices-after-sorting-array) |
 ## Two Pointers
@@ -136,4 +138,28 @@
 |  |
 | ------- |
 | [1477-product-of-the-last-k-numbers](https://github.com/RahulPatel-0/DSA/tree/master/1477-product-of-the-last-k-numbers) |
+## Combinatorics
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/RahulPatel-0/DSA/tree/master/1307-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/RahulPatel-0/DSA/tree/master/1307-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/RahulPatel-0/DSA/tree/master/1307-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/RahulPatel-0/DSA/tree/master/1307-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/RahulPatel-0/DSA/tree/master/1307-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/RahulPatel-0/DSA/tree/master/1307-ugly-number-iii) |
 <!---LeetCode Topics End-->
