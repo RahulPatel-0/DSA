@@ -17,6 +17,7 @@
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/RahulPatel-0/DSA/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [4041-climbing-stairs-ii](https://github.com/RahulPatel-0/DSA/tree/master/4041-climbing-stairs-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/RahulPatel-0/DSA/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/RahulPatel-0/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/RahulPatel-0/DSA/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -42,6 +43,7 @@
 | [3625-stone-removal-game](https://github.com/RahulPatel-0/DSA/tree/master/3625-stone-removal-game) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/RahulPatel-0/DSA/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/RahulPatel-0/DSA/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/RahulPatel-0/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/RahulPatel-0/DSA/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4245-count-commas-in-range](https://github.com/RahulPatel-0/DSA/tree/master/4245-count-commas-in-range) |
 | [4248-count-commas-in-range-ii](https://github.com/RahulPatel-0/DSA/tree/master/4248-count-commas-in-range-ii) |
@@ -108,6 +110,7 @@
 | [2706-minimum-score-by-changing-two-elements](https://github.com/RahulPatel-0/DSA/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/RahulPatel-0/DSA/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/RahulPatel-0/DSA/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/RahulPatel-0/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -117,6 +120,7 @@
 | [2706-minimum-score-by-changing-two-elements](https://github.com/RahulPatel-0/DSA/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RahulPatel-0/DSA/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/RahulPatel-0/DSA/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/RahulPatel-0/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
