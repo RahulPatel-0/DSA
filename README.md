@@ -9,6 +9,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RahulPatel-0/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/RahulPatel-0/DSA/tree/master/1477-product-of-the-last-k-numbers) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/RahulPatel-0/DSA/tree/master/1486-find-the-distance-value-between-two-arrays) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/RahulPatel-0/DSA/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/RahulPatel-0/DSA/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/RahulPatel-0/DSA/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/RahulPatel-0/DSA/tree/master/2844-sum-of-squares-of-special-elements) |
@@ -67,6 +68,7 @@
 | [0032-longest-valid-parentheses](https://github.com/RahulPatel-0/DSA/tree/master/0032-longest-valid-parentheses) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RahulPatel-0/DSA/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [1954-replace-all-digits-with-characters](https://github.com/RahulPatel-0/DSA/tree/master/1954-replace-all-digits-with-characters) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/RahulPatel-0/DSA/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/RahulPatel-0/DSA/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [3019-furthest-point-from-origin](https://github.com/RahulPatel-0/DSA/tree/master/3019-furthest-point-from-origin) |
 | [3811-reverse-degree-of-a-string](https://github.com/RahulPatel-0/DSA/tree/master/3811-reverse-degree-of-a-string) |
@@ -131,6 +133,7 @@
 |  |
 | ------- |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/RahulPatel-0/DSA/tree/master/1486-find-the-distance-value-between-two-arrays) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/RahulPatel-0/DSA/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 ## Design
 |  |
 | ------- |
