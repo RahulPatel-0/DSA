@@ -11,6 +11,7 @@
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/RahulPatel-0/DSA/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/RahulPatel-0/DSA/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/RahulPatel-0/DSA/tree/master/2210-find-target-indices-after-sorting-array) |
+| [2227-sum-of-subarray-ranges](https://github.com/RahulPatel-0/DSA/tree/master/2227-sum-of-subarray-ranges) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/RahulPatel-0/DSA/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/RahulPatel-0/DSA/tree/master/2844-sum-of-squares-of-special-elements) |
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RahulPatel-0/DSA/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -87,6 +88,7 @@
 | [0020-valid-parentheses](https://github.com/RahulPatel-0/DSA/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/RahulPatel-0/DSA/tree/master/0032-longest-valid-parentheses) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RahulPatel-0/DSA/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
+| [2227-sum-of-subarray-ranges](https://github.com/RahulPatel-0/DSA/tree/master/2227-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -170,4 +172,8 @@
 |  |
 | ------- |
 | [1307-ugly-number-iii](https://github.com/RahulPatel-0/DSA/tree/master/1307-ugly-number-iii) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2227-sum-of-subarray-ranges](https://github.com/RahulPatel-0/DSA/tree/master/2227-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
